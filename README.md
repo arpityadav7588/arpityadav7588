@@ -64,5 +64,5 @@ I’m always open to **collaborations**, **hardware hacking**, or deep dives int
 > “The only true wisdom is in knowing you know nothing.” — Socrates  
 > In engineering, as in life: **question, build, fail, refine, repeat.**
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=arpityadav7588&show_icons=true&theme=radical)](https://github.com/your-username)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=arpityadav7588&layout=compact&theme=radical)](https://github.com/your-username)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=arpityadav7588&show_icons=true&theme=radical)](https://github.com/arpityadav7588)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=arpityadav7588&layout=compact&theme=radical)](https://github.com/arpityadav7588)
